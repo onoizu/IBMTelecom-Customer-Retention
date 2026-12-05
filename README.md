@@ -32,7 +32,6 @@ python3 scripts/audit_data.py
 python3 scripts/clean_data.py
 python3 scripts/verify_cleaning.py
 ```
-
 To train the model, use Python 3.12:
 
 ```bash
