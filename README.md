@@ -42,6 +42,7 @@ python -m pip install -r requirements-model.txt
 python scripts/model_decision_tree.py
 ```
 
+
 Model outputs are saved to `reports/model/`, which is gitignored. For EDA, use [requirements-eda.txt](requirements-eda.txt) in a separate environment, then run `scripts/eda.py` and `scripts/verify_eda.py`.
 
 
