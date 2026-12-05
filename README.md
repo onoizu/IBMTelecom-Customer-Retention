@@ -1,7 +1,6 @@
 # IBM Telco Customer Retention
 
-A Python project exploring customer churn and retention opportunities using 7,043 records from the [IBM Telco Customer Churn dataset](docs/data_source.md).
-
+A Python project exploring customer churn and retention opportunities using 7,043 records from the [IBM Telco Customer Churn dataset](docs/data_source.md)
 
 
 ## What we did
