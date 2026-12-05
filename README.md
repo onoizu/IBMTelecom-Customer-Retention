@@ -12,6 +12,7 @@ A Python project exploring customer churn and retention opportunities using 7,04
 
 The three priority groups represent **19.2% of test customers** and contain **47.9% of observed test churners**.
 
+
 ![Share of test customers and observed churners in the three priority groups](reports/figures/churn-concentration.jpg)
 
 ## Explore the repository
